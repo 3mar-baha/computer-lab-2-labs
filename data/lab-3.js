@@ -139,6 +139,44 @@ int main()
       "out": `1
 1
 0`
+    },
+    {
+      "t": "عمليات الملف على عددين (قبل وبعد الزيادة)",
+      "b": `هذا مثال الملف الأول: يقرأ عددين ويطبع كل العمليات، ثم يجرّب x++ و++x و--x وx-- بالترتيب. راقب قيمة x بعد كل سطر.`,
+      "code": `#include <iostream>
+using namespace std;
+int main()
+{
+    int x, y;
+    cout << "Enter Two Integers:";
+    cin >> x >> y;
+    cout << "The Intergers are:" << x << " and " << y << endl;
+    cout << "The sum is= " << (x + y) << endl;
+    cout << "The difference is= " << (x - y) << endl;
+    cout << "The product is= " << (x * y) << endl;
+    cout << "The division is=" << (x / y) << endl;
+    cout << "The modulus is=" << (x % y) << endl;
+    cout << "The equation is=" << ((x + y) / 3) << endl;
+    cout << "x++=" << x++ << endl;
+    cout << "++x=" << ++x << endl;
+    cout << "--x=" << --x << endl;
+    cout << "x--=" << x-- << endl;
+    cout << "x=" << x << endl;
+    return 0;
+}`,
+      "stdin": "7 5",
+      "out": `Enter Two Integers:The Intergers are:7 and 5
+The sum is= 12
+The difference is= 2
+The product is= 35
+The division is=1
+The modulus is=2
+The equation is=4
+x++=7
+++x=9
+--x=8
+x--=8
+x=7`
     }
   ],
   "exercises": [

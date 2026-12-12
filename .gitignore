@@ -1,0 +1,11 @@
+# local analysis, PDFs, scratch pages
+work/
+*.pdf
+mkhtbr-hswb-2-llbt-lthmny.html
+directive-deepseek-harness-ar.md
+
+# one-shot authoring scripts kept out of the published site
+tools/author*.cjs
+tools/build-data.cjs
+tools/extract-labs.cjs
+tools/extract_pdfs.py
